@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-11T19:36:52.506130+00:00",
+  "checked_at": "2026-12-01T15:55:32.370581+00:00",
   "upstream": "security-alliance/seal-911",
   "upstream_branch": "main",
-  "upstream_commit": "9bd0426e1ddfecc475bc3d9933465f7a0ff535ee",
+  "upstream_commit": "b1b88b09a97b81f38341ee1261ef8408ba108140",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
